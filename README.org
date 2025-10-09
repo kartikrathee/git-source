@@ -1,0 +1,8 @@
+#+TITLE: Git from scratch
+
+
+#+begin_src shell
+  $ git clone --recursive https://github.com/kartikrathee95/git-source
+  $ cd write-yourself-a-git
+  $ make all
+#+end_src
